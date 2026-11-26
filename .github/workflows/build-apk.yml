@@ -30,7 +30,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Hoc-Tieng-Trung-APK
+          name: Everyone-s-Chinese
           path: bin/*.apk
           if-no-files-found: error
       - name: Upload build log
